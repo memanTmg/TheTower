@@ -1,8 +1,183 @@
-[gd_scene format=3 uid="uid://cxjs10pukpnx3"]
+[gd_scene format=4 uid="uid://cxjs10pukpnx3"]
+
+[ext_resource type="Texture2D" uid="uid://kynirtw4oukc" path="res://assets/World/tileset.png" id="1_dbls1"]
+[ext_resource type="PackedScene" uid="uid://bkg1axwb5n7h8" path="res://scene/substitute_mc.tscn" id="2_33cqm"]
+[ext_resource type="Texture2D" uid="uid://obo4y275m7j8" path="res://assets/own assets/grass_tile.png" id="2_xwcet"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_xlg7c"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xwcet"]
+texture = ExtResource("1_dbls1")
+0:0/0 = 0
+0:1/0 = 0
+0:2/0 = 0
+0:3/0 = 0
+0:4/0 = 0
+0:5/0 = 0
+0:6/0 = 0
+0:7/0 = 0
+0:8/0 = 0
+0:9/0 = 0
+0:10/0 = 0
+0:11/0 = 0
+0:12/0 = 0
+0:13/0 = 0
+0:14/0 = 0
+0:15/0 = 0
+0:16/0 = 0
+0:17/0 = 0
+0:18/0 = 0
+0:19/0 = 0
+3:7/size_in_atlas = Vector2i(3, 3)
+3:7/0 = 0
+3:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-26.50092, -7.9229584, -12.840652, -10.655014, 25.954514, -9.015781, 22.676048, 10.108597, 18.851173, 19.943985, 1.3660278, 23.22245, -18.30476, 13.933472)
+12:3/size_in_atlas = Vector2i(8, 7)
+12:3/0 = 0
+2:1/size_in_atlas = Vector2i(7, 6)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48.35735, -34.697086, 49.996582, -35.789906, 29.232979, 19.397575, -20.490402, 18.304756)
+20:2/size_in_atlas = Vector2i(4, 7)
+20:2/0 = 0
+20:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-27.599998, -37.999996, -6, -42.799995, 32.399994, -45.199997, 34, 50.799995, -16.119114, 30.8722)
+25:2/size_in_atlas = Vector2i(1, 7)
+25:2/0 = 0
+25:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8.400002, -43.599995, 9.199997, -43.599995, 9.199997, 44.4, -1.199997, 49.999992, -9.199997, 42.799995)
+27:2/size_in_atlas = Vector2i(4, 7)
+27:2/0 = 0
+27:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-33.199997, -43.599995, 7.5999985, -43.599995, 24.399994, -35.6, 15.599998, 33.200005, -34, 41.999992)
+33:3/size_in_atlas = Vector2i(3, 3)
+33:3/0 = 0
+33:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-13.199997, -15.599998, 13.199997, -14, 14.800003, 10, -10.800003, 14.800003)
+37:3/size_in_atlas = Vector2i(4, 3)
+37:3/0 = 0
+37:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-25.199997, -14.799995, 26, -16.399994, 22.799995, 10.800003, -19.599998, 12.400002)
+33:6/size_in_atlas = Vector2i(6, 3)
+33:6/0 = 0
+33:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-5.480448, -14.402111, 5.7353535, -15.676634, 18.480585, -11.59816, 27.657148, -1.6568813, 32.245438, 14.147205, 32.245438, 22.559055, 22.304152, 23.068867, 20.010012, 12.617779, 15.127903, 8.805794, -14.676319, 9.25737, -21.284534, 13.8923, -21.539436, 23.323769, -33.191063, 26.417374, -34.094223, 12.4184265, -28.421862, -1.1470718, -16.951155, -11.343256)
+43:3/size_in_atlas = Vector2i(3, 3)
+43:3/0 = 0
+43:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-3.0588531, -24.980652, 9.176559, -22.68651, 20.902176, -21.157082, 22.431595, -15.0393715, 17.333511, -14.274658, 13.764847, -4.078474, 17.333511, 2.8039513, 17.58841, 8.666756, 11.470703, 7.6471367, 4.333374, 8, 4.588272, 18.098225, 3.3137512, 23.19632, -4.3333893, 17.843323, -9.686386, 19.882557, -9.176575, 23.451221, -15.549179, 23.19632, -19.117844, 19.882557, -18.608047, 11.725613, -14.274658, 7.392231, -8, 5.6079025, -2.803955, 4.333378, 0, 0.5098076, -0.76472473, -4.8431873, -4.5882874, 0, -8, -1.019619, -12.235428, -3.8235703, -14.274658, 2.2941399, -19.117844, 3.8235703, -23.451225, -2.2941418, -18.098236, -4.078474, -18.862946, -10.196184, -16.823715, -17.588417)
+47:3/size_in_atlas = Vector2i(2, 2)
+47:3/0 = 0
+47:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-12.872683, -15.676634, 15.931538, -16.186443, 15.421726, 16.951157, 9.04911, 14.402111, 4.4608307, 10.068729, 4.4608307, 15.676632, -0.89216614, 12.872681, -2.4215946, 5.7353516, -10.323637, 5.4804497)
+52:3/size_in_atlas = Vector2i(2, 2)
+52:3/0 = 0
+52:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16.696253, -16.186443, 12.617775, -15.676634, 10.323635, 6.500065, -0.38235855, 8, 0.12745285, 12.362873, -3.4412136, 15.931538, -16.696253, 17.970772)
+48:6/size_in_atlas = Vector2i(2, 2)
+48:6/0 = 0
+48:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-12.870003, -15.127899, 15.579479, -15.127899, 16.934216, 15.579475, -11.966846, 16.482635, -11.966846, -1.5805283, -16.934216, -6.5478973)
+51:6/size_in_atlas = Vector2i(2, 2)
+51:6/0 = 0
+51:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-15.127899, -16.48264, 15.127903, -16.48264, 12.418423, -2.4836845, 12.870007, 16.934212, -15.579479, 16.03106)
+44:7/size_in_atlas = Vector2i(2, 2)
+44:7/0 = 0
+44:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-15.127899, -16.48264, 15.127903, -16.48264, 16.031055, 16.03106, -15.579479, 16.03106)
+46:9/size_in_atlas = Vector2i(3, 2)
+46:9/0 = 0
+46:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-10.068733, -4.205927, 6.500065, -10.323637, 11.088348, -15.166824, 24.088482, -16.186443, 24.598293, 15.676632, -21.53944, 15.931538, -11.343256, 5.7353516)
+53:9/size_in_atlas = Vector2i(3, 2)
+53:9/0 = 0
+53:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-24.598295, -16.186443, -11.08835, -15.931538, -5.7353554, -12.617779, 2.6764984, -8, 10.323635, -3.4412117, 10.578541, 4.7157364, 16.951153, 10.8334465, 21.794342, 15.931538, -24.343391, 15.931538)
+9:11/size_in_atlas = Vector2i(2, 3)
+9:11/0 = 0
+9:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-15.579475, -12.4184265, 16.482635, -14.676323, 16.03106, 22.80474, -15.579475, 23.256325)
+9:15/size_in_atlas = Vector2i(2, 2)
+9:15/0 = 0
+12:11/size_in_atlas = Vector2i(3, 3)
+12:11/0 = 0
+12:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-25.514217, -11.06369, 24.611061, -11.515266, 24.611061, 24.159477, -25.062637, 23.707901)
+12:15/size_in_atlas = Vector2i(2, 4)
+12:15/0 = 0
+16:11/size_in_atlas = Vector2i(2, 3)
+16:11/0 = 0
+15:15/size_in_atlas = Vector2i(4, 2)
+15:15/0 = 0
+19:11/size_in_atlas = Vector2i(2, 2)
+19:11/0 = 0
+22:11/size_in_atlas = Vector2i(1, 2)
+22:11/0 = 0
+24:11/size_in_atlas = Vector2i(2, 2)
+24:11/0 = 0
+24:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16.934216, -2.0321083, 15.579483, -4.741581, 15.579483, 14.224739, -15.579475, 16.934212)
+20:14/size_in_atlas = Vector2i(2, 3)
+20:14/0 = 0
+20:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-15.127899, 2.4836845, 16.482635, -12.870007, 16.482635, 25.062637, -15.127899, 23.256325)
+23:14/size_in_atlas = Vector2i(2, 3)
+23:14/0 = 0
+23:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-17.385796, -12.870007, 16.482635, -12.870007, 17.385796, 23.707901, -15.127899, 23.256325)
+26:14/size_in_atlas = Vector2i(2, 3)
+26:14/0 = 0
+26:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-17.385796, -12.870007, 16.03106, 3.8384209, 17.385796, 23.707901, -15.127899, 23.256325)
+27:10/size_in_atlas = Vector2i(2, 4)
+27:10/0 = 0
+27:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-15.127899, -3.3868446, 15.579483, -4.741581, 15.127899, 16.03106, -16.031055, 15.579475)
+30:11/size_in_atlas = Vector2i(2, 2)
+30:11/0 = 0
+30:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16.031055, -3.8384247, 0.67736816, -4.290001, 1.5805283, 15.127899, -14.676319, 16.03106)
+32:11/size_in_atlas = Vector2i(3, 6)
+32:11/0 = 0
+32:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-24.611061, -34.094223, 13.773163, -34.997383, 12.870003, 48.09317, -24.611061, 47.641594)
+29:15/size_in_atlas = Vector2i(2, 3)
+29:15/0 = 0
+29:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-17.385796, -12.870007, 6.999481, -17.385796, 17.385796, -10.61211, 17.385796, 23.707901, -15.127899, 23.256325)
+36:11/size_in_atlas = Vector2i(3, 3)
+36:11/0 = 0
+36:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-17.71587, -11.59816, 24.343388, -12.107969, 24.088482, 17.970772, -17.460966, 17.970772)
+40:11/size_in_atlas = Vector2i(2, 3)
+40:11/0 = 0
+40:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16.186443, -10.8334465, 16.441345, -11.343256, 16.441345, 19.245296, -16.696253, 19.245296)
+43:11/size_in_atlas = Vector2i(3, 3)
+43:11/0 = 0
+43:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-23.83358, -11.853064, 16.441345, -11.343256, 16.441345, 19.245296, -24.343391, 20.01001)
+35:15/size_in_atlas = Vector2i(5, 3)
+35:15/0 = 0
+35:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -8, 22.353165, -22.804745, 39.964752, -22.804745, 39.964752, 24.159477, -25.965797, 24.159477)
+41:15/size_in_atlas = Vector2i(3, 3)
+41:15/0 = 0
+41:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-25.062637, -24.611061, -2.9352646, -4.290001, 24.611061, 25.062637, -23.707901, 24.611061)
+47:12/size_in_atlas = Vector2i(6, 7)
+47:12/0 = 0
+47:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48.399994, -57.199993, 14, -56.399994, 48.4, -57.199993, 48.093178, 54.415283, -47.190014, 56.673172, 6.5478973, 27.320534, 17.837372, 6.0963173, 15.127899, -28.223694, 4.741585, -35.90054, 1.2000046, -46.799995, -4.4000015, -48.399994, -6.5478973, -37.255276, -18.740532, -21.901588, -19.643688, -9.257374, -20.095268, 15.579475, -8.35421, 26.417374, -1.5805244, 33.191063, -47.190014, 56.221596)
+9:6/size_in_atlas = Vector2i(2, 4)
+9:6/0 = 0
+9:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-15.572704, -6.2837257, 16.119118, -6.830139, 15.572708, 31.418617, -16.119114, 30.8722)
+42:7/0 = 0
+42:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+50:9/0 = 0
+50:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:11/size_in_atlas = Vector2i(7, 5)
+2:11/0 = 0
+2:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-46.286858, -25.9658, 41.31949, -26.417377, 39.964752, 40.867905, -46.286858, 40.867905)
+5:16/size_in_atlas = Vector2i(4, 3)
+5:16/0 = 0
+5:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-31.384747, -24.611061, 17.837372, -24.159481, 18.740532, 8.805794, -32.739483, 9.25737)
+2:16/size_in_atlas = Vector2i(3, 3)
+2:16/0 = 0
+2:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-11.515266, -23.256325, 22.804749, -23.707905, 23.256325, 7.4510536, -12.418423, 7.9026337)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p1ry8"]
+texture = ExtResource("2_xwcet")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_bjqgx"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
+physics_layer_0/physics_material = SubResource("PhysicsMaterial_xlg7c")
+sources/0 = SubResource("TileSetAtlasSource_xwcet")
+sources/1 = SubResource("TileSetAtlasSource_p1ry8")
 
 [node name="game" type="Node2D" unique_id=1870960449]
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=961675933]
+position = Vector2(-3.0000005, 7.000001)
+scale = Vector2(0.9624788, 0.9861087)
+tile_map_data = PackedByteArray("AAAAAAEAAQAAAAAAAAAAAAAAAQAAAAAAAAABAAAAAQAAAAAAAAABAAEAAQAAAAAAAAD//wEAAQAAAAAAAAD//wAAAQAAAAAAAAD/////AQAAAAAAAAAAAP//AQAAAAAAAAAAAP7/AQAAAAAAAAABAP7/AQAAAAAAAAACAP7/AQAAAAAAAAACAP//AQAAAAAAAAADAP//AQAAAAAAAAADAAAAAQAAAAAAAAACAAAAAQAAAAAAAAACAAEAAQAAAAAAAAD+/wEAAQAAAAAAAAD+/wAAAQAAAAAAAAD+////AQAAAAAAAAD///7/AQAAAAAAAAABAP//AQAAAAAAAAD+//7/AQAAAAAAAAD+/wIAAQAAAAAAAAD//wIAAQAAAAAAAAAAAAIAAQAAAAAAAAABAAIAAQAAAAAAAAACAAIAAQAAAAAAAAADAAEAAQAAAAAAAAADAP7/AQAAAAAAAAADAAIAAQAAAAAAAAA=")
 tile_set = SubResource("TileSet_bjqgx")
+
+[node name="substitute mc" parent="." unique_id=377776085 instance=ExtResource("2_33cqm")]
+position = Vector2(22, 3)
+
+[node name="Camera2D" type="Camera2D" parent="substitute mc" unique_id=132725433]
+position = Vector2(-5, 24)
+zoom = Vector2(4, 4)
