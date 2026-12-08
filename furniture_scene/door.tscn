@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cn6pfihosys2x"]
+
+[ext_resource type="Texture2D" uid="uid://cn3hbusm8mqa2" path="res://assets/atlas_16x.png" id="1_q4pv1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bjqgx"]
+size = Vector2(16, 19)
+
+[node name="door" type="Node2D" unique_id=1933626427]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1960726935]
+texture = ExtResource("1_q4pv1")
+region_enabled = true
+region_rect = Rect2(396, 57, 28, 29)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=419986542]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=810718407]
+position = Vector2(-2, -0.5)
+shape = SubResource("RectangleShape2D_bjqgx")

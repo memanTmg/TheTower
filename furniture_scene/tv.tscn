@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dt8r1xsgdo143"]
+
+[ext_resource type="Texture2D" uid="uid://cn3hbusm8mqa2" path="res://assets/atlas_16x.png" id="1_fyrrr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1xlpn"]
+size = Vector2(15.980123, 20.018871)
+
+[node name="TV" type="Node2D" unique_id=1674246958]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1886558468]
+texture = ExtResource("1_fyrrr")
+region_enabled = true
+region_rect = Rect2(144, 197, 16, 28)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1939615990]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1072741861]
+position = Vector2(-0.009946942, 0.98862326)
+rotation = -0.0019423872
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("RectangleShape2D_1xlpn")

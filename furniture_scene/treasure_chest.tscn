@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dllmfv3olpshk"]
+
+[ext_resource type="Texture2D" uid="uid://baj5kju2asrhg" path="res://assets/Pixel_16_interiors_v2_free/tiles and items.png" id="1_bqrgb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bjqgx"]
+size = Vector2(16, 10)
+
+[node name="treasure_chest" type="Node2D" unique_id=538446138]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=444301761]
+texture = ExtResource("1_bqrgb")
+region_enabled = true
+region_rect = Rect2(144, 53, 16, 12)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1641672059]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1348108987]
+shape = SubResource("RectangleShape2D_bjqgx")

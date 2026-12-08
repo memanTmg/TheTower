@@ -1,0 +1,193 @@
+[gd_scene format=4 uid="uid://do0ettoo4657s"]
+
+[ext_resource type="Texture2D" uid="uid://baj5kju2asrhg" path="res://assets/Pixel_16_interiors_v2_free/tiles and items.png" id="1_4y2vc"]
+[ext_resource type="PackedScene" uid="uid://uowrwb0brcjf" path="res://furniture_scene/green_carpet.tscn" id="2_34unu"]
+[ext_resource type="PackedScene" uid="uid://dpcadfo0g4r4r" path="res://furniture_scene/table.tscn" id="3_vs80n"]
+[ext_resource type="PackedScene" uid="uid://ygvayofq4yur" path="res://furniture_scene/chair_1.tscn" id="4_ny1w3"]
+[ext_resource type="PackedScene" uid="uid://jbfc38u6an0b" path="res://furniture_scene/chair_2.tscn" id="5_gy7om"]
+[ext_resource type="PackedScene" uid="uid://hak5v82p0g1e" path="res://furniture_scene/chair_3.tscn" id="6_ti288"]
+[ext_resource type="PackedScene" uid="uid://dxrxsvj4fgxa2" path="res://furniture_scene/green_bed.tscn" id="7_vl63q"]
+[ext_resource type="PackedScene" uid="uid://clfy5wgtjol4p" path="res://furniture_scene/small_table.tscn" id="8_s4r40"]
+[ext_resource type="PackedScene" uid="uid://bsybgaop73ysu" path="res://furniture_scene/lamp.tscn" id="9_0tlgq"]
+[ext_resource type="PackedScene" uid="uid://tjsirdj0jvsf" path="res://furniture_scene/sofa.tscn" id="10_cf6ab"]
+[ext_resource type="PackedScene" uid="uid://ctpnq8cm8t48d" path="res://furniture_scene/yellow_carpet.tscn" id="11_o4osd"]
+[ext_resource type="PackedScene" uid="uid://c03r6pwcuy5a3" path="res://furniture_scene/small_grass.tscn" id="12_5phob"]
+[ext_resource type="PackedScene" uid="uid://be4t3wkw8jkm" path="res://furniture_scene/small_stool.tscn" id="13_doq57"]
+[ext_resource type="PackedScene" uid="uid://bk1mp0pl25ico" path="res://furniture_scene/books.tscn" id="14_el7vl"]
+[ext_resource type="PackedScene" uid="uid://dt8r1xsgdo143" path="res://furniture_scene/tv.tscn" id="15_34unu"]
+[ext_resource type="PackedScene" uid="uid://dc1wfrjbc8den" path="res://furniture_scene/small_stool_2.tscn" id="15_vs80n"]
+[ext_resource type="PackedScene" uid="uid://bu2ijlgrfbp1" path="res://furniture_scene/desk.tscn" id="17_vl63q"]
+[ext_resource type="PackedScene" uid="uid://btw05rllhl5vj" path="res://furniture_scene/blue_carpet.tscn" id="18_s4r40"]
+[ext_resource type="PackedScene" uid="uid://dn3fgg77a2ynx" path="res://furniture_scene/green_carpet_2.tscn" id="19_0tlgq"]
+[ext_resource type="PackedScene" uid="uid://cn6pfihosys2x" path="res://furniture_scene/door.tscn" id="20_cf6ab"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e2e5d"]
+texture = ExtResource("1_4y2vc")
+3:2/0 = 0
+3:3/0 = 0
+2:1/0 = 0
+4:1/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+5:3/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+3:4/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+2:5/0 = 0
+2:4/0 = 0
+1:4/0 = 0
+1:3/0 = 0
+2:2/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+3:1/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+9:1/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+11:1/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+9:3/0 = 0
+8:3/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_1xlpn"]
+sources/1 = SubResource("TileSetAtlasSource_e2e5d")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rf40g"]
+texture = ExtResource("1_4y2vc")
+10:4/size_in_atlas = Vector2i(2, 1)
+10:4/0 = 0
+10:5/size_in_atlas = Vector2i(2, 1)
+10:5/0 = 0
+8:5/size_in_atlas = Vector2i(2, 1)
+8:5/0 = 0
+9:3/0 = 0
+8:6/size_in_atlas = Vector2i(3, 2)
+8:6/0 = 0
+6:7/0 = 0
+5:7/0 = 0
+5:6/0 = 0
+3:6/size_in_atlas = Vector2i(2, 2)
+3:6/0 = 0
+1:6/size_in_atlas = Vector2i(2, 2)
+1:6/0 = 0
+1:8/size_in_atlas = Vector2i(2, 2)
+1:8/0 = 0
+3:8/size_in_atlas = Vector2i(1, 2)
+3:8/0 = 0
+4:8/0 = 0
+4:9/0 = 0
+5:8/size_in_atlas = Vector2i(3, 2)
+5:8/0 = 0
+8:9/0 = 0
+10:8/size_in_atlas = Vector2i(1, 2)
+10:8/0 = 0
+9:8/size_in_atlas = Vector2i(1, 2)
+9:8/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_jre5i"]
+sources/0 = SubResource("TileSetAtlasSource_rf40g")
+
+[node name="house1_interior" type="Node2D" unique_id=1294646439]
+
+[node name="ground" type="TileMapLayer" parent="." unique_id=581030134]
+tile_map_data = PackedByteArray("AAAcABUAAQADAAMAAAAdABUAAQADAAMAAAAeABUAAQADAAMAAAAfABUAAQADAAMAAAAfABYAAQADAAMAAAAgABYAAQADAAMAAAAhABYAAQADAAMAAAAhABcAAQADAAMAAAAiABcAAQADAAMAAAAiABgAAQADAAMAAAAjABgAAQADAAMAAAAjABkAAQADAAMAAAAjABoAAQADAAMAAAAjABsAAQADAAMAAAAfAB8AAQADAAMAAAAeAB8AAQADAAMAAAAdAB8AAQADAAMAAAAdAB4AAQADAAMAAAAdAB0AAQADAAMAAAAcABwAAQADAAMAAAAcABsAAQADAAMAAAAcABoAAQADAAMAAAAcABkAAQADAAMAAAAcABgAAQADAAMAAAAcABcAAQADAAMAAAAdABcAAQADAAMAAAAdABYAAQADAAMAAAAcABYAAQADAAMAAAAdABsAAQADAAMAAAAdABwAAQADAAMAAAAeABwAAQADAAMAAAAeAB0AAQADAAMAAAAeAB4AAQADAAMAAAAcAB4AAQADAAMAAAAcAB0AAQADAAMAAAAbABwAAQADAAMAAAAfABsAAQADAAMAAAAfABwAAQADAAMAAAAbAB0AAQADAAMAAAAaABwAAQADAAMAAAAaABsAAQADAAMAAAAaABoAAQADAAMAAAAaABkAAQADAAMAAAAaABgAAQADAAMAAAAbABgAAQADAAMAAAAbABcAAQADAAMAAAAeABcAAQADAAMAAAAfABcAAQADAAMAAAAfABgAAQADAAMAAAAgABoAAQADAAMAAAAgABsAAQADAAMAAAAZABoAAQADAAMAAAAZABkAAQADAAMAAAAZABgAAQADAAMAAAAaABcAAQADAAMAAAAaABYAAQADAAMAAAAbABYAAQADAAMAAAAeABgAAQADAAMAAAAdABgAAQADAAMAAAAbABkAAQADAAMAAAAbABUAAQADAAMAAAAZABcAAQADAAMAAAAYABkAAQADAAMAAAAYABgAAQADAAMAAAAYABoAAQADAAMAAAAZABsAAQADAAMAAAAYABsAAQADAAMAAAAZABwAAQADAAMAAAAaAB0AAQADAAMAAAAbAB4AAQADAAMAAAAcAB8AAQADAAIAAAAcABQAAQADAAMAAAAdABQAAQADAAMAAAAeABQAAQADAAMAAAAfABQAAQADAAMAAAAbABoAAQADAAMAAAAbABsAAQADAAMAAAAgABUAAQADAAMAAAAeABYAAQADAAMAAAAiABwAAQADAAMAAAAhAB0AAQADAAMAAAAgAB4AAQADAAMAAAAfAB4AAQADAAMAAAAfAB0AAQADAAMAAAAgAB0AAQADAAMAAAAgABwAAQADAAMAAAAhABwAAQADAAMAAAAhABsAAQADAAMAAAAiABsAAQADAAMAAAAiABoAAQADAAMAAAAiABkAAQADAAMAAAAhABkAAQADAAMAAAAhABgAAQADAAMAAAAgABcAAQADAAIAAAAgABgAAQADAAMAAAAgABkAAQADAAMAAAAhABoAAQADAAMAAAAeABsAAQADAAMAAAAdABkAAQADAAMAAAAdABoAAQADAAMAAAAeABoAAQADAAMAAAAeABkAAQADAAMAAAAfABkAAQADAAMAAAAfABoAAQADAAMAAAAkABgAAQADAAIAAAAkABkAAQADAAIAAAAkABoAAQADAAIAAAAkABsAAQADAAIAAAAlABsAAQADAAIAAAAmABsAAQADAAIAAAAnABsAAQADAAIAAAAnABoAAQADAAIAAAAnABkAAQADAAIAAAAmABkAAQADAAIAAAAlABkAAQADAAIAAAAlABoAAQADAAIAAAAmABoAAQADAAIAAAAlABgAAQADAAIAAAAmABgAAQADAAIAAAAmABcAAQADAAIAAAAnABcAAQADAAIAAAAnABgAAQADAAIAAAAmABYAAQADAAIAAAAlABYAAQADAAIAAAAlABcAAQADAAIAAAAkABcAAQADAAIAAAAkABYAAQADAAIAAAAnABYAAQADAAIAAAAoABcAAQADAAIAAAAoABgAAQADAAIAAAAoABkAAQADAAIAAAAoABoAAQADAAIAAAAoABsAAQADAAIAAAAoABwAAQADAAIAAAAnABwAAQADAAIAAAAmABwAAQADAAIAAAAlABwAAQADAAIAAAAlAB0AAQADAAIAAAAkAB0AAQADAAIAAAAkABwAAQADAAIAAAAnAB0AAQADAAIAAAAoAB0AAQADAAIAAAAoABYAAQADAAIAAAApABYAAQADAAIAAAApABcAAQADAAIAAAApABgAAQADAAIAAAAqABgAAQADAAIAAAAqABkAAQADAAIAAAAqABoAAQADAAIAAAAqABsAAQADAAIAAAAqABwAAQADAAIAAAAqAB0AAQADAAIAAAApAB0AAQADAAIAAAApABwAAQADAAIAAAApABsAAQADAAIAAAApABoAAQADAAIAAAApABkAAQADAAIAAAAqABYAAQADAAIAAAAqABcAAQADAAIAAAAXABYAAQADAAIAAAAXABwAAQADAAIAAAAXAB0AAQADAAIAAAAQAB0AAQADAAIAAAAQABwAAQADAAIAAAAQABsAAQADAAIAAAAQABoAAQADAAIAAAAQABkAAQADAAIAAAAQABgAAQADAAIAAAAQABcAAQADAAIAAAAQABYAAQADAAIAAAARABYAAQADAAIAAAASABYAAQADAAIAAAATABYAAQADAAIAAAAUABYAAQADAAIAAAAVABYAAQADAAIAAAAWABYAAQADAAIAAAAWABcAAQADAAIAAAAWABgAAQADAAIAAAAWABkAAQADAAIAAAAWABoAAQADAAIAAAAWABsAAQADAAIAAAAXABsAAQADAAIAAAAWAB0AAQADAAIAAAAVAB0AAQADAAIAAAAUAB0AAQADAAIAAAATAB0AAQADAAIAAAASAB0AAQADAAIAAAARAB0AAQADAAIAAAARABwAAQADAAIAAAARABsAAQADAAIAAAARABoAAQADAAIAAAARABkAAQADAAIAAAARABgAAQADAAIAAAARABcAAQADAAIAAAASABcAAQADAAIAAAATABcAAQADAAIAAAAUABcAAQADAAIAAAAVABcAAQADAAIAAAAXABgAAQADAAIAAAAXABkAAQADAAIAAAAXABoAAQADAAIAAAAWABwAAQADAAIAAAAVABwAAQADAAIAAAAUABwAAQADAAIAAAATABwAAQADAAIAAAASABwAAQADAAIAAAASABsAAQADAAIAAAASABkAAQADAAIAAAASABgAAQADAAIAAAAUABgAAQADAAIAAAAVABgAAQADAAIAAAAVABkAAQADAAIAAAAVABsAAQADAAIAAAAUABsAAQADAAIAAAATABsAAQADAAIAAAATABgAAQADAAIAAAAUABkAAQADAAIAAAAUABoAAQADAAIAAAAVABoAAQADAAIAAAATABoAAQADAAIAAAATABkAAQADAAIAAAASABoAAQADAAIAAAAsAB0AAQADAAIAAAAsABwAAQADAAIAAAAsABsAAQADAAIAAAAsABoAAQADAAIAAAAsABkAAQADAAIAAAAsABgAAQADAAIAAAArABgAAQADAAIAAAArABcAAQADAAIAAAArABYAAQADAAIAAAAsABYAAQADAAIAAAAsABcAAQADAAIAAAArAB0AAQADAAIAAAArABwAAQADAAIAAAArABsAAQADAAIAAAArABoAAQADAAIAAAArABkAAQADAAIAAAAQABUAAQADAAEAAAARABUAAQADAAEAAAASABUAAQADAAEAAAATABUAAQADAAEAAAAUABUAAQADAAEAAAAVABUAAQADAAEAAAAWABUAAQADAAEAAAAXABUAAQADAAEAAAAYABUAAQAEAAEAAAAPABUAAQACAAEAAAAPABYAAQABAAMAAAAPABcAAQABAAMAAAAPABgAAQABAAMAAAAPABkAAQABAAMAAAAPABoAAQABAAMAAAAPABsAAQABAAMAAAAPABwAAQABAAMAAAAPAB0AAQABAAMAAAAPAB4AAQABAAQAAAAQAB4AAQADAAUAAAARAB4AAQADAAUAAAASAB4AAQADAAUAAAATAB4AAQADAAUAAAAUAB4AAQADAAUAAAAVAB4AAQADAAUAAAAWAB4AAQADAAUAAAAXAB4AAQADAAUAAAAYAB4AAQAEAAUAAAAYAB0AAQAEAAQAAAAbABQAAQACAAIAAAAaABQAAQACAAEAAAAaABUAAQACAAIAAAAXABcAAQADAAIAAAAYABYAAQAEAAIAAAAYABcAAQADAAMAAAAZABUAAQABAAIAAAAZABYAAQACAAIAAAAYABwAAQADAAMAAAAjABwAAQADAAMAAAAjABcAAQADAAMAAAAbAB8AAQACAAQAAAAaAB4AAQACAAQAAAAaAB8AAQABAAQAAAAZAB0AAQACAAQAAAAZAB4AAQABAAQAAAAgAB8AAQAEAAQAAAAhAB4AAQAEAAQAAAAiAB0AAQAEAAQAAAAhAB8AAQAEAAUAAAAiAB4AAQAEAAUAAAAcABMAAQADAAEAAAAdABMAAQADAAEAAAAeABMAAQADAAEAAAAfABMAAQADAAEAAAAbABMAAQACAAEAAAAgABMAAQAEAAEAAAAgABQAAQAEAAIAAAAhABUAAQAEAAIAAAAiABYAAQAEAAIAAAAhABQAAQAEAAEAAAAiABUAAQAEAAEAAAAjABYAAQACAAIAAAAkABUAAQADAAEAAAAjABUAAQACAAEAAAAjAB0AAQACAAQAAAAjAB4AAQABAAQAAAAkAB4AAQADAAUAAAAlAB4AAQADAAUAAAAmAB4AAQADAAUAAAAnAB4AAQADAAUAAAAoAB4AAQADAAUAAAApAB4AAQADAAUAAAAqAB4AAQADAAUAAAArAB4AAQADAAUAAAAsAB4AAQADAAUAAAAlABUAAQADAAEAAAAmABUAAQADAAEAAAAnABUAAQADAAEAAAAoABUAAQADAAEAAAApABUAAQADAAEAAAAqABUAAQADAAEAAAArABUAAQADAAEAAAAsABUAAQADAAEAAAAtABUAAQAEAAEAAAAtABYAAQAFAAMAAAAtABcAAQAFAAMAAAAtABgAAQAFAAMAAAAtABkAAQAFAAMAAAAtABoAAQAFAAMAAAAtABsAAQAFAAMAAAAtABwAAQAFAAMAAAAtAB0AAQAFAAMAAAAtAB4AAQAFAAQAAAAdACAAAQADAAMAAAAeACAAAQADAAMAAAAfACAAAQADAAMAAAAcACAAAQADAAMAAAAgACAAAQAFAAMAAAAbACAAAQABAAMAAAAbACEAAQABAAQAAAAcACEAAQADAAUAAAAfACEAAQADAAUAAAAgACEAAQAFAAQAAAAdACEAAQADAAUAAAAeACEAAQADAAUAAAAmAB0AAQADAAIAAAA=")
+tile_set = SubResource("TileSet_1xlpn")
+
+[node name="decoration" type="TileMapLayer" parent="." unique_id=547641307]
+tile_set = SubResource("TileSet_jre5i")
+
+[node name="decoration_sprite" type="Node2D" parent="." unique_id=351796179]
+
+[node name="green_carpet" parent="decoration_sprite" unique_id=1376534430 instance=ExtResource("2_34unu")]
+position = Vector2(590.00006, 415)
+rotation = 1.5621926
+scale = Vector2(1, 0.9986231)
+
+[node name="green_carpet2" parent="decoration_sprite" unique_id=1190371477 instance=ExtResource("2_34unu")]
+position = Vector2(478.99997, 486)
+rotation = 0.0015576095
+scale = Vector2(1, 0.9986231)
+
+[node name="green_carpet4" parent="decoration_sprite" unique_id=1195870351 instance=ExtResource("2_34unu")]
+position = Vector2(370.00003, 416)
+rotation = 1.5659385
+scale = Vector2(1, 0.9986231)
+
+[node name="table" parent="decoration_sprite" unique_id=1873174640 instance=ExtResource("3_vs80n")]
+position = Vector2(687.00006, 376.00003)
+rotation = 0.0017765015
+
+[node name="chair1" parent="decoration_sprite" unique_id=1432091193 instance=ExtResource("4_ny1w3")]
+position = Vector2(711, 371)
+
+[node name="chair_2" parent="decoration_sprite" unique_id=1052105459 instance=ExtResource("5_gy7om")]
+position = Vector2(687, 355)
+
+[node name="chair_3" parent="decoration_sprite" unique_id=763245293 instance=ExtResource("6_ti288")]
+position = Vector2(687, 392)
+
+[node name="green bed" parent="decoration_sprite" unique_id=52119272 instance=ExtResource("7_vl63q")]
+position = Vector2(273, 370)
+
+[node name="small_table" parent="decoration_sprite" unique_id=1942413002 instance=ExtResource("8_s4r40")]
+position = Vector2(295, 362)
+
+[node name="lamp" parent="decoration_sprite" unique_id=268583036 instance=ExtResource("9_0tlgq")]
+position = Vector2(295, 355)
+
+[node name="sofa" parent="decoration_sprite" unique_id=1539806025 instance=ExtResource("10_cf6ab")]
+position = Vector2(478, 405)
+
+[node name="yellow_carpet" parent="decoration_sprite" unique_id=1345776493 instance=ExtResource("11_o4osd")]
+position = Vector2(479, 358)
+
+[node name="table2" parent="decoration_sprite" unique_id=1910162669 instance=ExtResource("3_vs80n")]
+position = Vector2(478, 431)
+
+[node name="small_grass" parent="decoration_sprite" unique_id=704910463 instance=ExtResource("12_5phob")]
+position = Vector2(469, 421)
+
+[node name="small_stool" parent="decoration_sprite" unique_id=1415664126 instance=ExtResource("13_doq57")]
+position = Vector2(486, 371)
+
+[node name="small_table2" parent="decoration_sprite" unique_id=211550191 instance=ExtResource("8_s4r40")]
+position = Vector2(447, 345)
+
+[node name="small_table3" parent="decoration_sprite" unique_id=732040215 instance=ExtResource("8_s4r40")]
+position = Vector2(513, 344)
+
+[node name="lamp2" parent="decoration_sprite" unique_id=995238726 instance=ExtResource("9_0tlgq")]
+position = Vector2(447, 338)
+
+[node name="books" parent="decoration_sprite" unique_id=1426733567 instance=ExtResource("14_el7vl")]
+position = Vector2(513, 338)
+
+[node name="small_stool2" parent="decoration_sprite" unique_id=1905467447 instance=ExtResource("15_vs80n")]
+position = Vector2(470, 372)
+
+[node name="TV" parent="decoration_sprite" unique_id=1674246958 instance=ExtResource("15_34unu")]
+position = Vector2(479, 332)
+
+[node name="desk" parent="decoration_sprite" unique_id=223320546 instance=ExtResource("17_vl63q")]
+position = Vector2(336, 363)
+
+[node name="chair_4" parent="decoration_sprite" unique_id=1691318266 instance=ExtResource("6_ti288")]
+position = Vector2(336, 376)
+
+[node name="blue_carpet" parent="decoration_sprite" unique_id=390436313 instance=ExtResource("18_s4r40")]
+position = Vector2(313, 419)
+
+[node name="green_carpet3" parent="decoration_sprite" unique_id=633578686 instance=ExtResource("19_0tlgq")]
+position = Vector2(646, 415)
+
+[node name="door" parent="decoration_sprite" unique_id=1933626427 instance=ExtResource("20_cf6ab")]
+position = Vector2(481, 529)

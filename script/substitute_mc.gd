@@ -3,6 +3,11 @@ extends CharacterBody2D
 const speed = 250
 const acceleration = 1200
 
+# To assign character body to a group
+
+func _ready()-> void:
+	add_to_group("player")
+
 # To apply physics, we use physics proccess
 
 func _physics_process(delta: float) -> void:

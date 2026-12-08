@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://btw05rllhl5vj"]
+
+[ext_resource type="Texture2D" uid="uid://cn3hbusm8mqa2" path="res://assets/atlas_16x.png" id="1_w7j4l"]
+
+[node name="blue_carpet" type="Node2D" unique_id=633578686]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2079348151]
+texture = ExtResource("1_w7j4l")
+region_enabled = true
+region_rect = Rect2(262, 53, 36, 40)
