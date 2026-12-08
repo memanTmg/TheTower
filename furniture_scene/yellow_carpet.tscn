@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://ctpnq8cm8t48d"]
+
+[ext_resource type="PackedScene" uid="uid://uowrwb0brcjf" path="res://furniture_scene/green_carpet.tscn" id="1_sf6eo"]
+
+[node name="yellow_carpet" unique_id=1376534430 instance=ExtResource("1_sf6eo")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=975036395]
+region_rect = Rect2(127, 78, 34, 20)

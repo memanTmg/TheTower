@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dc1wfrjbc8den"]
+
+[ext_resource type="Texture2D" uid="uid://baj5kju2asrhg" path="res://assets/Pixel_16_interiors_v2_free/tiles and items.png" id="1_46qda"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bjqgx"]
+radius = 4.0
+
+[node name="small_stool2" type="Node2D" unique_id=1905467447]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2100497190]
+texture = ExtResource("1_46qda")
+region_enabled = true
+region_rect = Rect2(81, 117, 14, 13)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1665220100]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1824631787]
+position = Vector2(1, -1)
+shape = SubResource("CircleShape2D_bjqgx")

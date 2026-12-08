@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c03r6pwcuy5a3"]
+
+[ext_resource type="Texture2D" uid="uid://baj5kju2asrhg" path="res://assets/Pixel_16_interiors_v2_free/tiles and items.png" id="1_7wngm"]
+
+[node name="small_grass" type="Node2D" unique_id=704910463]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1989739957]
+position = Vector2(0, -0.5)
+scale = Vector2(1, 0.9583333)
+texture = ExtResource("1_7wngm")
+region_enabled = true
+region_rect = Rect2(47, 136, 16, 27)

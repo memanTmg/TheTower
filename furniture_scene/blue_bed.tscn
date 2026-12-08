@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bkfjqytqw4tm2"]
+
+[ext_resource type="PackedScene" uid="uid://dxrxsvj4fgxa2" path="res://furniture_scene/green_bed.tscn" id="1_ey1l2"]
+
+[node name="blue bed" unique_id=52119272 instance=ExtResource("1_ey1l2")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=2023394602]
+region_rect = Rect2(16, 128, 23, 33)
+
+[node name="CollisionShape2D" parent="StaticBody2D" parent_id_path=PackedInt32Array(1946794861) index="0" unique_id=162714565]
+position = Vector2(0, 2)

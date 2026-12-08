@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://uowrwb0brcjf"]
+
+[ext_resource type="Texture2D" uid="uid://baj5kju2asrhg" path="res://assets/Pixel_16_interiors_v2_free/tiles and items.png" id="1_t2a24"]
+
+[node name="green_carpet" type="Node2D" unique_id=1376534430]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=975036395]
+texture = ExtResource("1_t2a24")
+region_enabled = true
+region_rect = Rect2(132, 100, 38, 25)

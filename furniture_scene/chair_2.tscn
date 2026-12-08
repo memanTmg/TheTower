@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://jbfc38u6an0b"]
+
+[ext_resource type="Texture2D" uid="uid://baj5kju2asrhg" path="res://assets/Pixel_16_interiors_v2_free/tiles and items.png" id="1_ocij8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bjqgx"]
+size = Vector2(10, 13)
+
+[node name="chair_2" type="Node2D" unique_id=1052105459]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1734070571]
+texture = ExtResource("1_ocij8")
+region_enabled = true
+region_rect = Rect2(145, 141, 14, 20)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=142950934]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1309879354]
+position = Vector2(0, -1.5)
+shape = SubResource("RectangleShape2D_bjqgx")
