@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cm60dky8b5qqr" path="res://house_scene/house.tscn" id="4_p1ry8"]
 [ext_resource type="PackedScene" uid="uid://07r3bt7iiutq" path="res://outside scene/street_lamp.tscn" id="4_xlg7c"]
 [ext_resource type="Script" uid="uid://be3eyvu8aq7qy" path="res://script/gamemanager.gd" id="4_xwcet"]
+[ext_resource type="PackedScene" uid="uid://do0ettoo4657s" path="res://house_scene/house_1_interior.tscn" id="5_qpk70"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_xlg7c"]
 
@@ -145,22 +146,23 @@ tile_set = SubResource("TileSet_8jovo")
 [node name="gamemanager" type="Node2D" parent="." unique_id=1347020012]
 script = ExtResource("4_xwcet")
 
-[node name="Node2D" type="Node2D" parent="." unique_id=1469213349]
+[node name="y_sort" type="Node2D" parent="." unique_id=1469213349]
 y_sort_enabled = true
 
-[node name="house2" parent="Node2D" unique_id=1291346623 instance=ExtResource("4_p1ry8")]
+[node name="house" parent="y_sort" unique_id=1291346623 instance=ExtResource("4_p1ry8")]
 y_sort_enabled = true
 position = Vector2(227, -36)
+interior_scene = ExtResource("5_qpk70")
 
-[node name="street_lamp" parent="Node2D" unique_id=3680719 instance=ExtResource("4_xlg7c")]
+[node name="street_lamp" parent="y_sort" unique_id=3680719 instance=ExtResource("4_xlg7c")]
 position = Vector2(77, 8)
 
-[node name="street_lamp2" parent="Node2D" unique_id=2076731321 instance=ExtResource("4_xlg7c")]
+[node name="street_lamp2" parent="y_sort" unique_id=2076731321 instance=ExtResource("4_xlg7c")]
 position = Vector2(-39, 11)
 
-[node name="substitute mc" parent="Node2D" unique_id=377776085 instance=ExtResource("2_33cqm")]
+[node name="substitute mc" parent="y_sort" unique_id=377776085 instance=ExtResource("2_33cqm")]
 position = Vector2(22, 3)
 
-[node name="Camera2D" type="Camera2D" parent="Node2D/substitute mc" unique_id=132725433]
+[node name="Camera2D2" type="Camera2D" parent="y_sort/substitute mc" unique_id=132725433]
 position = Vector2(-5, 24)
 zoom = Vector2(4, 4)

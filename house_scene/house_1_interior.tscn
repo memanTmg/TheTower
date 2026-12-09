@@ -191,3 +191,6 @@ position = Vector2(646, 415)
 
 [node name="door" parent="decoration_sprite" unique_id=1933626427 instance=ExtResource("20_cf6ab")]
 position = Vector2(481, 529)
+
+[node name="player_spawnpoint" type="Marker2D" parent="." unique_id=1279885359]
+position = Vector2(479, 513)

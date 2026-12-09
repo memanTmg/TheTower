@@ -86,7 +86,7 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_v22g1"]
 size = Vector2(12, 7)
 
-[node name="placeholder" type="CharacterBody2D" unique_id=377776085]
+[node name="substitute_mc" type="CharacterBody2D" unique_id=377776085]
 script = ExtResource("1_5to8t")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=669145592]
@@ -99,3 +99,7 @@ frame_progress = 0.2984269
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=334531050]
 position = Vector2(1, -4)
 shape = SubResource("RectangleShape2D_v22g1")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=409724383]
+zoom = Vector2(4, 4)
+position_smoothing_enabled = true
