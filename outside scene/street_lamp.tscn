@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://07r3bt7iiutq"]
+
+[ext_resource type="Texture2D" uid="uid://b4p7vj3j01cr1" path="res://assets/Pixel 16 v2 village free/Pixel 16 v2 village free.png" id="1_cw222"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qpk70"]
+size = Vector2(10, 6)
+
+[node name="street_lamp" type="Node2D" unique_id=3680719]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1716791544]
+y_sort_enabled = true
+position = Vector2(3, -14)
+texture = ExtResource("1_cw222")
+region_enabled = true
+region_rect = Rect2(163, 35, 22, 44)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2015944151]
+position = Vector2(0, 2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1603340282]
+position = Vector2(1, -1)
+shape = SubResource("RectangleShape2D_qpk70")

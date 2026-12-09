@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://b4p7vj3j01cr1" path="res://assets/Pixel 16 v2 village free/Pixel 16 v2 village free.png" id="2_p1ry8"]
 [ext_resource type="Texture2D" uid="uid://btd86res43vm3" path="res://assets/grass_tilesest_1.png" id="2_xwcet"]
 [ext_resource type="PackedScene" uid="uid://cm60dky8b5qqr" path="res://house_scene/house.tscn" id="4_p1ry8"]
+[ext_resource type="PackedScene" uid="uid://07r3bt7iiutq" path="res://outside scene/street_lamp.tscn" id="4_xlg7c"]
 [ext_resource type="Script" uid="uid://be3eyvu8aq7qy" path="res://script/gamemanager.gd" id="4_xwcet"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_xlg7c"]
@@ -139,18 +140,27 @@ tile_map_data = PackedByteArray("AAD9//7/AAAAAAAAAAD9////AAAAAAEAAAD9/wAAAAAAAAI
 tile_set = SubResource("TileSet_bjqgx")
 
 [node name="house" type="TileMapLayer" parent="tile_map" unique_id=1580570662]
-tile_map_data = PackedByteArray("AAAIAPz/AAABAAcAAAATAP3/AAAGAAMAAAAKAAEAAAAKAAIAAAASAAEAAAAKAAIAAAAUAAQAAAANAAEAAAAMAAAAAAAMAAUAAAAPAAAAAAANAAUAAAAEAAoAAAAJAAkAAAACAAgAAAAKAAEAAAAHAAwAAAAOAAQAAAAGAAwAAAANAAQAAAAJAAwAAAAOAAUAAAA=")
 tile_set = SubResource("TileSet_8jovo")
-
-[node name="house2" parent="tile_map" unique_id=1291346623 instance=ExtResource("4_p1ry8")]
-position = Vector2(223, -44)
-
-[node name="substitute mc" parent="." unique_id=377776085 instance=ExtResource("2_33cqm")]
-position = Vector2(22, 3)
-
-[node name="Camera2D" type="Camera2D" parent="substitute mc" unique_id=132725433]
-position = Vector2(-5, 24)
-zoom = Vector2(4, 4)
 
 [node name="gamemanager" type="Node2D" parent="." unique_id=1347020012]
 script = ExtResource("4_xwcet")
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1469213349]
+y_sort_enabled = true
+
+[node name="house2" parent="Node2D" unique_id=1291346623 instance=ExtResource("4_p1ry8")]
+y_sort_enabled = true
+position = Vector2(227, -36)
+
+[node name="street_lamp" parent="Node2D" unique_id=3680719 instance=ExtResource("4_xlg7c")]
+position = Vector2(77, 8)
+
+[node name="street_lamp2" parent="Node2D" unique_id=2076731321 instance=ExtResource("4_xlg7c")]
+position = Vector2(-39, 11)
+
+[node name="substitute mc" parent="Node2D" unique_id=377776085 instance=ExtResource("2_33cqm")]
+position = Vector2(22, 3)
+
+[node name="Camera2D" type="Camera2D" parent="Node2D/substitute mc" unique_id=132725433]
+position = Vector2(-5, 24)
+zoom = Vector2(4, 4)
