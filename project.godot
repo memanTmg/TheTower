@@ -14,10 +14,6 @@ config/name="The tower"
 run/main_scene="uid://cxjs10pukpnx3"
 config/features=PackedStringArray("4.7", "Forward Plus")
 
-[autoload]
-
-Gamemanager="*uid://be3eyvu8aq7qy"
-
 [display]
 
 window/stretch/mode="canvas_items"

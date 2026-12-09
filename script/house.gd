@@ -8,6 +8,7 @@ var player_last_position : Vector2
 @onready var detection_area = $Area2D
 @onready var prompt = $Area2D/Label
 @onready var player = $"../substitute mc"
+@onready var game_manager = $"../../gamemanager"
 
 var player_nearby = false
 
@@ -18,8 +19,7 @@ func _ready():
 
 func _process(_delta):
 	if player_nearby and Input.is_action_just_pressed("interact"):
-		player_last_position = player.global_position
-		get_tree().change_scene_to_packed(interior_scene)
+		game_manager.enter_house(interior_scene)
 
 func _on_body_entered(body):
 	if body.is_in_group("player"):

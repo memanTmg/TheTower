@@ -1,17 +1,17 @@
 [gd_scene format=4 uid="uid://cxjs10pukpnx3"]
 
-[ext_resource type="PackedScene" uid="uid://bkg1axwb5n7h8" path="res://scene/substitute_mc.tscn" id="2_33cqm"]
-[ext_resource type="Texture2D" uid="uid://b4p7vj3j01cr1" path="res://assets/Pixel 16 v2 village free/Pixel 16 v2 village free.png" id="2_p1ry8"]
-[ext_resource type="Texture2D" uid="uid://btd86res43vm3" path="res://assets/grass_tilesest_1.png" id="2_xwcet"]
-[ext_resource type="PackedScene" uid="uid://cm60dky8b5qqr" path="res://house_scene/house.tscn" id="4_p1ry8"]
-[ext_resource type="PackedScene" uid="uid://07r3bt7iiutq" path="res://outside scene/street_lamp.tscn" id="4_xlg7c"]
-[ext_resource type="Script" uid="uid://be3eyvu8aq7qy" path="res://script/gamemanager.gd" id="4_xwcet"]
-[ext_resource type="PackedScene" uid="uid://do0ettoo4657s" path="res://house_scene/house_1_interior.tscn" id="5_qpk70"]
+[ext_resource type="Texture2D" uid="uid://btd86res43vm3" path="res://assets/grass_tilesest_1.png" id="1_p1hux"]
+[ext_resource type="Texture2D" uid="uid://b4p7vj3j01cr1" path="res://assets/Pixel 16 v2 village free/Pixel 16 v2 village free.png" id="2_of57s"]
+[ext_resource type="PackedScene" uid="uid://cm60dky8b5qqr" path="res://house_scene/house.tscn" id="4_tqoya"]
+[ext_resource type="PackedScene" uid="uid://do0ettoo4657s" path="res://house_scene/house_1_interior.tscn" id="5_k65ib"]
+[ext_resource type="PackedScene" uid="uid://07r3bt7iiutq" path="res://outside scene/street_lamp.tscn" id="6_wscrc"]
+[ext_resource type="PackedScene" uid="uid://bkg1axwb5n7h8" path="res://scene/substitute_mc.tscn" id="7_mswub"]
+[ext_resource type="PackedScene" uid="uid://u1f3jobaoa4n" path="res://gamemanager/gamemanager.tscn" id="7_p1hux"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_xlg7c"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dbls1"]
-texture = ExtResource("2_xwcet")
+texture = ExtResource("1_p1hux")
 texture_region_size = Vector2i(32, 32)
 0:1/0 = 0
 0:1/0/terrain_set = 0
@@ -42,7 +42,7 @@ terrain_set_0/terrain_0/color = Color(0.5, 0.34375, 0.25, 1)
 sources/0 = SubResource("TileSetAtlasSource_dbls1")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_33cqm"]
-texture = ExtResource("2_p1ry8")
+texture = ExtResource("2_of57s")
 10:2/size_in_atlas = Vector2i(2, 3)
 10:2/0 = 0
 10:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9.015778, -19.397583, 11.747833, -19.397583, 8, -8, -2.458847, -13.387066, 0.8196182, 21.036812, -9.562187, 19.397575)
@@ -129,7 +129,7 @@ terrain_set_0/terrain_0/name = "grass_terain_2"
 terrain_set_0/terrain_0/color = Color(0.5, 0.34375, 0.25, 1)
 sources/0 = SubResource("TileSetAtlasSource_33cqm")
 
-[node name="game" type="Node2D" unique_id=1870960449]
+[node name="main" type="Node2D" unique_id=1870960449]
 
 [node name="tile_map" type="Node2D" parent="." unique_id=2086928294]
 
@@ -143,26 +143,25 @@ tile_set = SubResource("TileSet_bjqgx")
 [node name="house" type="TileMapLayer" parent="tile_map" unique_id=1580570662]
 tile_set = SubResource("TileSet_8jovo")
 
-[node name="gamemanager" type="Node2D" parent="." unique_id=1347020012]
-script = ExtResource("4_xwcet")
-
 [node name="y_sort" type="Node2D" parent="." unique_id=1469213349]
 y_sort_enabled = true
 
-[node name="house" parent="y_sort" unique_id=1291346623 instance=ExtResource("4_p1ry8")]
+[node name="house" parent="y_sort" unique_id=1291346623 instance=ExtResource("4_tqoya")]
 y_sort_enabled = true
 position = Vector2(227, -36)
-interior_scene = ExtResource("5_qpk70")
+interior_scene = ExtResource("5_k65ib")
 
-[node name="street_lamp" parent="y_sort" unique_id=3680719 instance=ExtResource("4_xlg7c")]
+[node name="street_lamp" parent="y_sort" unique_id=3680719 instance=ExtResource("6_wscrc")]
 position = Vector2(77, 8)
 
-[node name="street_lamp2" parent="y_sort" unique_id=2076731321 instance=ExtResource("4_xlg7c")]
+[node name="street_lamp2" parent="y_sort" unique_id=2076731321 instance=ExtResource("6_wscrc")]
 position = Vector2(-39, 11)
 
-[node name="substitute mc" parent="y_sort" unique_id=377776085 instance=ExtResource("2_33cqm")]
+[node name="substitute mc" parent="y_sort" unique_id=377776085 instance=ExtResource("7_mswub")]
 position = Vector2(22, 3)
 
 [node name="Camera2D2" type="Camera2D" parent="y_sort/substitute mc" unique_id=132725433]
 position = Vector2(-5, 24)
 zoom = Vector2(4, 4)
+
+[node name="gamemanager" parent="." unique_id=945852814 instance=ExtResource("7_p1hux")]
